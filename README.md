@@ -1,2 +1,7 @@
-# instrucciones26
-Instrucciones de la prueba de GIT 2026 Altair
+# Código Readme.md
+# Sistema Core - Guía de Uso
+Aplicación principal del sistema.
+
+## Ejecución
+1. Compilar: javac App.java
+2. Ejecutar: java App
