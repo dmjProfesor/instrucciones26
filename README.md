@@ -25,5 +25,7 @@ Al finalizar la prueba, debes subir a la tarea de Google Classroom **estos 3 ele
 ## 4. CALIFICACIONES  
 
 5 a 7. Se ha completado el apartado 1 de manera satisfactoria
+
 +2 puntos. Se ha completado el apartado 2 de manera satisfactoria. Siendo imprescindible tener completo el apartado 1.
+
 +1 punto. Se ha completado el apartado 3 de manera satisfactoria. Siendo imprescindible tener completo el apartado 1.
