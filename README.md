@@ -1,2 +1,8 @@
-# instrucciones26
-Instrucciones de la prueba de GIT 2026 Altair
+# Código de App.java para Métricas
+
+public class App {
+    public static void main(String[] args) {
+        System.out.println("=== SISTEMA CORE v1.0 ===");
+        System.out.println("MÓDULO MÉTRICAS: Telemetría activa.");
+    }
+}
