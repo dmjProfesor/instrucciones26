@@ -1,2 +1,7 @@
-# instrucciones26
-Instrucciones de la prueba de GIT 2026 Altair
+# Código App.java para Registro
+public class App {
+    public static void main(String[] args) {
+        System.out.println("=== SISTEMA CORE v1.0 ===");
+        System.out.println("MÓDULO REGISTRO: Registro de usuarios activo.");
+    }
+}
